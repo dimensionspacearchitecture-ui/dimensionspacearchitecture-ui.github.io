@@ -54,11 +54,12 @@
       <div class="fact"><span class="fact-label">LOCATION</span><span class="fact-value">Paengaroa, Bay of Plenty</span></div>
       <div class="fact"><span class="fact-label">PROJECT</span><span class="fact-value">Renovation &amp; extension · 256 m²</span></div>
       <div class="fact"><span class="fact-label">BUILDER</span><span class="fact-value">Diack Homes</span></div>
-      <div class="award">
+      <a class="award award-link" href="https://www.masterbuilder.org.nz/RMBA/News/HOY/2026/BOPCP_HOY_2026_Winners_Announced.aspx" target="_blank" rel="noopener">
         <span class="award-label">AWARD</span>
         <span class="award-title">2026 House of the Year — Regional Gold</span>
         <span class="award-detail">Bay of Plenty &amp; Central Plateau · Renovation $1–2 million</span>
-      </div>
+        <span class="award-more">SEE THE WINNERS ↗</span>
+      </a>
     </aside>
   </div>
 </section>
@@ -89,10 +90,28 @@
       <h2 class="section-title">Same site, <span class="strong">a new way of living.</span></h2>
     </div>
     <div class="grid grid-420">
-      <figure class="figure"><img loading="lazy" decoding="async" src="/assets/img/maungarangi-before-02.jpg" alt="The original house from the driveway" class="photo photo-400"><figcaption class="caption">BEFORE · FROM THE DRIVEWAY</figcaption></figure>
-      <figure class="figure"><img loading="lazy" decoding="async" src="/assets/img/maungarangi-dusk.jpg" alt="The finished home at dusk" class="photo photo-400"><figcaption class="caption">AFTER · THE FRONT AT DUSK</figcaption></figure>
-      <figure class="figure"><img loading="lazy" decoding="async" src="/assets/img/maungarangi-before-01.jpg" alt="The original deck and rear of the house" class="photo photo-400"><figcaption class="caption">BEFORE · THE OLD DECK</figcaption></figure>
-      <figure class="figure"><img loading="lazy" decoding="async" src="/assets/img/maungarangi-after-04.jpg" alt="The new north-facing deck and covered outdoor room" class="photo photo-400"><figcaption class="caption">AFTER · THE NORTH DECK</figcaption></figure>
+      <figure class="figure">
+        <div class="compare">
+          <img loading="lazy" decoding="async" src="/assets/img/maungarangi-dusk.jpg" alt="After: the finished home at dusk" class="compare-img">
+          <img loading="lazy" decoding="async" src="/assets/img/maungarangi-before-02.jpg" alt="Before: the original house from the driveway" class="compare-img compare-before">
+          <span class="compare-tag compare-tag-before" aria-hidden="true">BEFORE</span>
+          <span class="compare-tag compare-tag-after" aria-hidden="true">AFTER</span>
+          <span class="compare-handle" aria-hidden="true"></span>
+          <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="Compare before and after, from the driveway">
+        </div>
+        <figcaption class="caption">FROM THE DRIVEWAY · DRAG TO COMPARE</figcaption>
+      </figure>
+      <figure class="figure">
+        <div class="compare">
+          <img loading="lazy" decoding="async" src="/assets/img/maungarangi-after-04.jpg" alt="After: the new north-facing deck and covered outdoor room" class="compare-img">
+          <img loading="lazy" decoding="async" src="/assets/img/maungarangi-before-01.jpg" alt="Before: the original deck and rear of the house" class="compare-img compare-before">
+          <span class="compare-tag compare-tag-before" aria-hidden="true">BEFORE</span>
+          <span class="compare-tag compare-tag-after" aria-hidden="true">AFTER</span>
+          <span class="compare-handle" aria-hidden="true"></span>
+          <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="Compare before and after, the deck">
+        </div>
+        <figcaption class="caption">THE DECK · DRAG TO COMPARE</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -163,6 +182,19 @@
   </div>
 </section>
 
+<section class="band band-ruled-top">
+  <div class="container next-project">
+    <a class="next-card" href="/projects/massee-way/">
+      <img loading="lazy" decoding="async" src="/assets/img/massee-gable.jpg" alt="Massee Way, a steep dark gable home in Te Puke" class="photo next-photo pos-35">
+      <span class="next-text">
+        <span class="eyebrow">NEXT PROJECT</span>
+        <span class="next-name">Massee Way <span class="next-arrow" aria-hidden="true">→</span></span>
+        <span class="card-meta">NEW HOME · TE PUKE</span>
+      </span>
+    </a>
+  </div>
+</section>
+
 <section class="band band-dark">
   <div class="container cta">
     <h2 class="cta-title">Have a home with good bones? <span class="strong">Let’s talk.</span></h2>
@@ -177,5 +209,6 @@
 </footer>
 
 </div>
+<script src="/assets/compare.js" defer></script>
 </body>
 </html>

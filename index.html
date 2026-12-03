@@ -214,6 +214,36 @@
       <input type="hidden" name="_next" value="https://www.dimensionspace.co.nz/thanks/">
       <label class="field">NAME<input type="text" name="name" required autocomplete="name" class="input"></label>
       <label class="field">EMAIL<input type="email" name="email" required autocomplete="email" class="input"></label>
+      <div class="form-row">
+        <label class="field">PROJECT TYPE<select name="Project type" class="input input-select">
+          <option value="">Choose one</option>
+          <option>New home</option>
+          <option>Alterations &amp; additions</option>
+          <option>Renovation</option>
+          <option>Site analysis &amp; feasibility</option>
+          <option>Something else</option>
+        </select></label>
+        <label class="field">LOCATION<input type="text" name="Location" placeholder="e.g. Pāpāmoa" autocomplete="address-level2" class="input"></label>
+      </div>
+      <div class="form-row">
+        <label class="field">ROUGH BUILD BUDGET (NZD)<select name="Budget" class="input input-select">
+          <option value="">Choose one</option>
+          <option>Under $250k</option>
+          <option>$250k–$500k</option>
+          <option>$500k–$1m</option>
+          <option>$1m–$2m</option>
+          <option>Over $2m</option>
+          <option>Not sure yet</option>
+        </select></label>
+        <label class="field">TIMING<select name="Timing" class="input input-select">
+          <option value="">Choose one</option>
+          <option>As soon as possible</option>
+          <option>Within 3 months</option>
+          <option>3–6 months</option>
+          <option>6–12 months</option>
+          <option>Just exploring</option>
+        </select></label>
+      </div>
       <label class="field">ABOUT YOUR PROJECT<textarea rows="5" name="message" required class="input input-area"></textarea></label>
       <button type="submit" class="btn-submit">SEND ENQUIRY</button>
     </form>
