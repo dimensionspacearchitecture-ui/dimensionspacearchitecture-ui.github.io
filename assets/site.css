@@ -190,6 +190,41 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .walkthrough-title{margin: 0; font-size: 26px; font-weight: 400}
 .pos-bottom{object-position: center bottom}
 
+/* Enquiry form: extra fields */
+.form-row{display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 20px}
+.input-select{appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23D9D5CD' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; background-size: 12px; padding-right: 40px; cursor: pointer}
+.input-select option{color: var(--charcoal-deep); background: var(--white)}
+.input::placeholder{color: #9A978F}
+.form-row .input{box-sizing: border-box; height: 50px}
+
+/* Before/after slider (Maungarangi) */
+.compare{--pos: 50%; position: relative; height: 440px; overflow: hidden; background: var(--charcoal); touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none}
+.compare-img{position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none}
+.compare-before{clip-path: inset(0 calc(100% - var(--pos)) 0 0)}
+.compare-tag{position: absolute; top: 16px; padding: 6px 10px; font-size: 11px; letter-spacing: 0.22em; background: rgba(46, 46, 46, 0.72); color: var(--paper); pointer-events: none}
+.compare-tag-before{left: 16px}
+.compare-tag-after{right: 16px}
+.compare-handle{position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: var(--paper); pointer-events: none}
+.compare-handle::after{content: ""; position: absolute; top: 50%; left: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233A3A3A' stroke-width='1.6'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center / 22px no-repeat; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25)}
+.compare:focus-within .compare-handle::after{outline: 2px solid var(--sage); outline-offset: 3px}
+.compare-range{position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap}
+
+/* Award box as a link */
+.award-link,.award-link:hover{color: var(--white); text-decoration: none}
+.award-link:hover{background: var(--sage-deep)}
+.award-more{font-size: 11px; letter-spacing: 0.22em; padding-top: 6px}
+
+/* Next project link (project pages) */
+.next-project{padding: 56px 32px}
+.next-card,.next-card:hover{display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 32px; align-items: center; text-decoration: none; color: var(--charcoal)}
+.next-photo{height: 280px}
+.next-text{display: flex; flex-direction: column; gap: 12px}
+.next-name{font-size: 32px; font-weight: 300}
+.next-arrow{display: inline-block; transition: transform 0.2s}
+.next-card:hover .next-name{color: var(--sage)}
+.next-card:hover .next-arrow{transform: translateX(6px)}
+@media (prefers-reduced-motion: reduce){.next-arrow{transition: none}}
+
 /* Phones */
 @media (max-width:720px){
   h1{font-size:40px!important}
@@ -197,6 +232,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   section>div{padding-top:56px!important;padding-bottom:56px!important}
   .photo-640,.photo-560,.photo-540,.photo-520,.hero-photo{height:340px!important}
   .photo-440,.photo-480{height:300px!important}
+  .compare{height:300px}
+  .next-photo{height:220px}
+  .next-name{font-size:26px}
   header nav{width:100%;justify-content:space-between;gap:12px!important;font-size:12px!important;letter-spacing:0.1em!important}
   header nav a{padding:6px 0}
   header nav a:last-child{display:none}
