@@ -225,6 +225,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .next-card:hover .next-arrow{transform: translateX(6px)}
 @media (prefers-reduced-motion: reduce){.next-arrow{transition: none}}
 
+/* Reviews (homepage) */
+.reviews{padding: 88px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px}
+.reviews-text{flex: 1 1 520px; display: flex; flex-direction: column; gap: 16px}
+
 /* Phones */
 @media (max-width:720px){
   h1{font-size:40px!important}
