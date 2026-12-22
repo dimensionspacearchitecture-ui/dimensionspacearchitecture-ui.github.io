@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maungarangi flythrough · Dimension Space Architecture</title>
+<meta name="robots" content="noindex">
+<style>
+  html, body { margin: 0; height: 100%; background: #2E2E2E; overflow: hidden;
+    font-family: Montserrat, "Helvetica Neue", Arial, sans-serif; color: #F7F5F1; }
+  #stage { position: fixed; inset: 0; }
+  #c { display: block; width: 100%; height: 100%; }
+  .ov { position: absolute; opacity: 0; pointer-events: none; }
+  #brand { top: 4.2%; left: 4%; font-size: clamp(10px, 1vw, 15px); letter-spacing: .32em; }
+  #layer { top: 4.2%; right: 4%; font-size: clamp(10px, 1vw, 15px); letter-spacing: .2em; font-variant-numeric: tabular-nums; }
+  #t1 { top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; width: 100%; }
+  #t1 .big { font-size: clamp(40px, 7.4vw, 140px); font-weight: 300; letter-spacing: .18em; margin: 0 0 .3em; padding-left: .18em; }
+  #t1 .sub { font-size: clamp(11px, 1.15vw, 17px); letter-spacing: .32em; }
+  #t2 { left: 6%; bottom: 12%; max-width: 34vw; font-size: clamp(20px, 2.6vw, 48px); font-weight: 300; line-height: 1.12; }
+  #t2 em { font-style: normal; font-weight: 500; }
+  #t3 { left: 0; right: 0; bottom: 11%; text-align: center; }
+  #t3 .big { font-size: clamp(30px, 4.6vw, 88px); font-weight: 300; letter-spacing: .02em; }
+  #t3 .big b { font-weight: 500; }
+  #t3 .sub { font-size: clamp(11px, 1.1vw, 16px); letter-spacing: .3em; margin-top: 1.4em; color: #D9D5CD; }
+  #vig { position: absolute; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(to top, rgba(20, 20, 20, .6) 0%, rgba(20, 20, 20, 0) 38%),
+      radial-gradient(ellipse at center, transparent 55%, rgba(20, 20, 20, .45) 100%); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="c"></canvas>
+  <div id="vig"></div>
+  <div id="brand" class="ov">DIMENSION SPACE ARCHITECTURE</div>
+  <div id="layer" class="ov">LAYER 000 / 120</div>
+  <div id="t1" class="ov">
+    <div class="big">MAUNGARANGI</div>
+    <div class="sub">RENOVATION &amp; EXTENSION · PAENGAROA</div>
+  </div>
+  <div id="t2" class="ov">Rooms that open <em>to the garden.</em></div>
+  <div id="t3" class="ov">
+    <div class="big">Simple spaces. <b>Brighter lives.</b></div>
+    <div class="sub">DIMENSION SPACE ARCHITECTURE · MOUNT MAUNGANUI</div>
+    <div class="sub" style="margin-top:.6em">DIMENSIONSPACE.CO.NZ</div>
+  </div>
+</div>
+<script type="importmap">
+{ "imports": {
+    "three": "https://unpkg.com/three@0.169.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="./flythrough.js"></script>
+</body>
+</html>
